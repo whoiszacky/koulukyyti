@@ -2,15 +2,23 @@ import { IMenuItem } from "@/types";
 
 export const menuItems: IMenuItem[] = [
     {
-        text: "Features",
-        url: "#features"
+        text: "Etusivu",
+        url: "#etusivu"
     },
     {
-        text: "Pricing",
-        url: "#pricing"
+        text: "Huoltajille",
+        url: "#huoltajille"
     },
     {
-        text: "Testimonials",
-        url: "#testimonials"
-    }
+        text: "Kuljettaja",
+        url: "#kuljettaja"
+    },
+    {
+        text: "Kyydinjärjestelijä",
+        url: "#kyydinjarjestelija"
+    },
+    {
+        text: "Reittisuunnittelu",
+        url: "#reittisuunnittelu"
+    },
 ];

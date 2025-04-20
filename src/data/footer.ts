@@ -6,24 +6,47 @@ export const footerDetails: {
     email: string;
     telephone: string;
     socials: ISocials;
+    copyright: string;
+    companyName: string;
+    address: string;
+    phoneNumbers: string[];
 } = {
-    subheading: "Empowering businesses with cutting-edge financial technology solutions.",
+    subheading: "Olemme digitaalisen koulukyyditysten hallinnan asiantuntijoita ja edelläkävijöitä ",
     quickLinks: [
         {
-            text: "Features",
-            url: "#features"
+            text: "Etusivu",
+            url: "/"
         },
         {
-            text: "Pricing",
-            url: "#pricing"
+            text: "Oppilaalle",
+            url: "/oppilaalle"
         },
         {
-            text: "Testimonials",
-            url: "#testimonials"
+            text: "Huoltajille",
+            url: "/huoltajille"
+        },
+        {
+            text: "Kuljettaja",
+            url: "/kuljettaja"
+        },
+        {
+            text: "Kyydinjärjestelijä",
+            url: "/kyydinjarjestelija"
+        },
+        {
+            text: "Reittisuunnittelu",
+            url: "/reittisuunnittelu"
         }
     ],
-    email: 'address@yoursite.com',
-    telephone: '+1 (123) 456-7890',
+    email: 'contact@aisoft.fi',
+    telephone: '+358 45 7832 4353',
+    copyright: '© 2024 Aisoft Oy. All Rights Reserved. aisoft.fi',
+    companyName: 'Aisoft Oy',
+    address: 'Virtakatu 5, 18100 Heinola, Finland',
+    phoneNumbers: [
+        '+358 45 7832 4353',
+        '+358 45 7874 6236'
+    ],
     socials: {
         // github: 'https://github.com',
         // x: 'https://twitter.com/x',
